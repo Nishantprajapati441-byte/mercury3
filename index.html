@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee+Spice&family=Noto+Sans+TC:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-color: black;
+            color: aliceblue;
+            text-transform: uppercase;
+            font-family: "Roboto Condensed", sans-serif;
+            
+        }
+        .head{
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        .bdy{
+            display: flex;
+            justify-content: space-around;
+            padding-top: 100px;
+        }
+        .word{
+            height: 50px;
+            width: 500px;
+            text-decoration: underline;
+            line-height: 20px;
+        }
+        .btn{
+            margin: 5px;
+        }
+        button{
+            border: 1px solid white;
+            background-color:black;
+            color: aliceblue;
+            border-radius: 10px;
+            text-decoration: underline;
+        }
+        button:hover{
+            background-color: rgb(198, 125, 9);
+            color: rgb(230, 227, 223);
+        }
+        .btn2{
+            padding: 10px;
+            margin-left: 100px;
+            font-size: 20px;
+            font-weight: 100px;
+            
+        }
+        .mercury1{
+            font-weight:bold;
+            font-size: 30px;
+            text-transform: uppercase;
+            padding-top: 100px;
+            text-decoration: underline;
+        }
+        .logo{
+            size: 0px;
+        }
+        .mercury h3{
+            border: 1px solid white;
+            width: fit-content;
+            padding: 5px;
+        }
+        .light {
+    background-color: white;
+    color: black;
+}
+.light button{
+    background-color: aliceblue;
+    color: black;
+    border: 1px solid black;
+}
+.light h3{
+    border: 1px solid black;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="head">
+          <button class="logo">LOGO</button>
+         <div class="btn">   
+            <span><button>HOME</button></span>
+            <span><button>OFFERS</button></span>
+            <span><button>BUY NOW</button></span>
+            <span><button>SELL NOW</button></span>
+            <span><button>ABOUT US</button></span>
+            <span><button>SIGN UP</button></span>
+          </div>
+        </div>
+        <button id="mode">Mode</button>
+    </header>
+    <div class="bdy">
+        <div class="mercury1">MERCURY</div>
+        <div class="word">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae rem, quis iusto eaque ullam minima quisquam pariatur voluptates deleniti voluptate nam officia distinctio dolor blanditiis asperiores eligendi deserunt nobis excepturi dolores ducimus debitis provident. Veritatis voluptas pariatur enim temporibus consequatur. Numquam enim voluptatem doloribus necessitatibus repudiandae excepturi magni libero placeat aspernatur, esse illum incidunt odit sunt quidem explicabo! Ipsam, rerum voluptatibus aspernatur repellendus molestias excepturi! Quidem in illum necessitatibus, porro eaque ab vero, placeat explicabo cumque sint ducimus? Aliquam, omnis repudiandae. Possimus ex eius repudiandae repellat quo voluptatibus molestiae libero. Eos quod delectus dignissimos est, minus ipsam laborum magnam sequi.</div>
+        <div class="mercury">
+    <iframe 
+        src="https://solarsystem.nasa.gov/gltf_embed/2369" 
+        width="300" 
+        height="300" 
+        frameborder="0">
+    </iframe>
+    <h3>Rotating Image</h3>
+      </div>
+    </div>
+    <div ><button class="btn2"> Buy now</button></div>
+    <script>
+        let btn=document.querySelector("#mode")
+        let mode="dark"
+        let body=document.querySelector("body")
+        btn.addEventListener("click",function(){
+             body.classList.toggle("light")
+        })
+    </script>
+</body>
+</html>
